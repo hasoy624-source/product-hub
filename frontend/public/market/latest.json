@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:11:47+00:00",
+  "updated_at": "2026-12-14T15:18:43+00:00",
   "sources": [
     {
       "id": "pulsar-puffco",
@@ -11,7 +11,7 @@
       "max_products": 80,
       "max_collection_pages": 5,
       "max_review_pages": 10,
-      "last_run_at": "2026-12-13T14:11:49+00:00",
+      "last_run_at": "2026-12-14T15:18:46+00:00",
       "last_status": "not_found",
       "message": "HTTP 404",
       "retry_after": 0,
@@ -3266,6 +3266,19 @@
     }
   ],
   "runs": [
+    {
+      "id": "run-dc5b5d0c9ac14052b99da7b4631d7a0b",
+      "source_id": "pulsar-puffco",
+      "started_at": "2026-12-14T15:18:43+00:00",
+      "finished_at": "2026-12-14T15:18:46+00:00",
+      "status": "not_found",
+      "products_found": 0,
+      "products_scanned": 0,
+      "reviews_found": 0,
+      "new_reviews": 0,
+      "message": "HTTP 404",
+      "retry_after": 0
+    },
     {
       "id": "run-97ed7ae896904daea40b554eed74d964",
       "source_id": "pulsar-puffco",
